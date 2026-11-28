@@ -1,0 +1,61 @@
+city = input("Enter the name of a city: ")
+temperature = float(input("Enter the today's temperature in celsius: "))
+
+if temperature > 35:
+    print("Warning it is very hot today.")
+
+elif temperature > 25:
+    print("Great day to go outside.")
+
+elif temperature > 15:
+    print("Weather is cold, wear a jacket.")
+
+else:
+    print("Grab a jacket before you go out.")
+
+
+import datetime
+import calendar
+
+now=datetime.datetime.now()
+print("city:",city)
+print("Time Now ",now)
+print(calendar.calendar(now.year))
+
+number = int(input("Enter a number: "))
+if number % 2 == 0:
+    print("The number is even.")
+else:
+    print("The number is odd.")
+
+year = int(input("Enter a year: "))
+if year % 4 == 0:
+    print(year, "is a leap year.")
+else:
+    print(year, "is not a leap year.")
+
+
+feelings= input("How are you feeling today? ")
+if feelings == "good":
+    print("That's great to hear!")
+else:
+    print("I hope your day gets better!")
+
+
+is_active = True
+
+if is_active:
+    print("TRUE")
+else:
+    print("FALSE")
+
+if temperature > 20 and temperature < 35 :
+    print("It's a warm day.")
+else:
+    print("It's not a warm day.")
+
+day = input("What day is it today? ")
+if day== "Saturday" or day == "Sunday":
+    print("It's the weekend!")
+else:
+    print("It's a weekday.")
